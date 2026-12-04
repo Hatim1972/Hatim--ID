@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Hatem.ID</title>
+<style>:root{--bg:#e8edf7;--sf:#fff;--tx:#0e1a33;--mu:#66748f;--br:#dbe3f0;--ac:#1f56e0;--gd:#d9b36c;--rd:#d92d4f;--gr:#15a36a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root{--bg:#070d1c;--sf:#111b33;--tx:#e8eefc;--mu:#8b9bb8;--br:#22304f;--ac:#7aa2ff}}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;min-height:100vh}
+.wrap{max-width:440px;margin:0 auto;padding:16px}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.logo{font-weight:800;font-size:21px;letter-spacing:1px;direction:ltr}.logo b{color:var(--gd)}
+.langs{display:flex;gap:3px;background:var(--sf);border:1px solid var(--br);border-radius:99px;padding:3px}
+.langs button{border:0;background:none;color:var(--mu);font-weight:700;font-size:12px;padding:6px 10px;border-radius:99px;cursor:pointer}
+.langs button.on{background:var(--ac);color:#fff}
+.idc{background:var(--sf);border-radius:24px;overflow:hidden;border:1px solid var(--br);box-shadow:0 24px 50px -22px rgba(11,27,58,.55)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:14px 18px;background:linear-gradient(120deg,#0b1b3a,#17408f);color:#fff;border-bottom:3px solid var(--gd)}
+.top b{font-size:19px;letter-spacing:1px;direction:ltr}.top i{font-style:normal;color:var(--gd)}.top span{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;opacity:.85}
+.hero{display:flex;gap:14px;padding:18px;align-items:flex-start;background:radial-gradient(circle at 100% 0,rgba(31,86,224,.12),transparent 55%)}
+.ph{flex:none;width:112px;height:150px;border-radius:16px;background:#cfd8ea center/cover;border:3px solid var(--sf);box-shadow:0 0 0 2px var(--gd),0 10px 20px -8px rgba(0,0,0,.4);display:grid;place-items:center;font-size:44px}
+.who{flex:1;min-width:0}.who h2{margin:2px 0 6px;font-size:22px;line-height:1.25;word-break:break-word}.who p{margin:2px 0;color:var(--mu);font-size:13.5px}
+.bt{margin-top:10px;display:inline-flex;align-items:center;gap:8px;background:var(--rd);color:#fff;border-radius:14px;padding:6px 12px;direction:ltr}.bt small{font-size:10px;opacity:.9;text-transform:uppercase;letter-spacing:.8px}.bt b{font-size:24px;line-height:1}
+.al{margin:0 18px 12px;padding:12px 14px;border-radius:14px;background:rgba(217,45,79,.1);border:1px solid rgba(217,45,79,.35)}
+.al h4{margin:0 0 6px;color:var(--rd);font-size:12px;letter-spacing:.8px;text-transform:uppercase}.al div{margin:4px 0;font-size:14.5px;white-space:pre-wrap;word-break:break-word}
+.gr2{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0 18px 14px}.cell{background:var(--bg);border-radius:12px;padding:10px 12px}.cell.w{grid-column:1/-1}
+.cell small{display:block;color:var(--mu);font-size:11px;font-weight:700;margin-bottom:3px}.cell div{font-size:14px;white-space:pre-wrap;word-break:break-word}
+.sos{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 18px 16px;padding:14px 16px;border-radius:16px;background:var(--gr);color:#fff;text-decoration:none;font-weight:700}
+.sos small{display:block;font-weight:500;opacity:.92;font-size:12px}.sos b{direction:ltr;font-size:18px}
+.ft{display:flex;justify-content:space-between;padding:10px 18px;background:var(--bg);color:var(--mu);font-size:11px;letter-spacing:.8px;text-transform:uppercase}
+.nf{background:var(--sf);border:1px solid var(--br);border-radius:20px;padding:30px;text-align:center;color:var(--mu)}
+.hid{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="logo">HATEM<b>.ID</b></div>
+<div class="langs" id="langs"><button data-l="ar">ع</button><button data-l="fr">FR</button><button data-l="en">EN</button><button data-l="de">DE</button></div></header>
+<div id="app"></div>
+</div>
+<script>
+const I={
+ar:{dir:'rtl',title:'بطاقة تعريف طبية',ro:'للقراءة فقط',nf:'البطاقة غير موجودة أو الرابط غير صالح',alert:'تنبيه طبي',ec:'جهة اتصال الطوارئ',edit:'تعديل',qr:'إنشاء رمز QR',save:'حفظ',cancel:'إلغاء',close:'إغلاق',photo:'الصورة الشخصية',qrTitle:'رمز QR الشخصي',qrHint:'عند مسحه تفتح البطاقة مباشرة بدون أي تسجيل.',del:'حذف البطاقة',sure:'اضغط مرة أخرى للتأكيد',add:'بطاقة جديدة',unnamed:'بطاقة',vu:'رابط صفحة العرض (حيث رفعت index.html)',open:'فتح الرابط',big:'حُذفت الصورة لأن البيانات أكبر من سعة الرمز.',
+f:{name:'الاسم الكامل',dob:'تاريخ الميلاد',id:'رقم الهوية',blood:'فصيلة الدم',allergies:'الحساسية',conditions:'الأمراض المزمنة',meds:'الأدوية الحالية',doctor:'الطبيب المعالج',insurance:'التأمين الصحي',donor:'التبرع بالأعضاء',ecName:'اسم جهة الطوارئ',ecPhone:'هاتف الطوارئ',notes:'ملاحظات مهمة'},yes:'نعم',no:'لا'},
+fr:{dir:'ltr',title:'Carte d’identité médicale',ro:'Lecture seule',nf:'Carte introuvable ou lien invalide',alert:'Alerte médicale',ec:'Contact d’urgence',edit:'Modifier',qr:'Générer le QR',save:'Enregistrer',cancel:'Annuler',close:'Fermer',photo:'Photo',qrTitle:'Votre QR personnel',qrHint:'Le scan ouvre directement la carte, sans inscription.',del:'Supprimer la carte',sure:'Appuyez encore pour confirmer',add:'Nouvelle carte',unnamed:'Carte',vu:'Lien de la page d’affichage (où index.html est hébergé)',open:'Ouvrir le lien',big:'Photo retirée : données trop volumineuses pour le QR.',
+f:{name:'Nom complet',dob:'Date de naissance',id:'N° d’identité',blood:'Groupe sanguin',allergies:'Allergies',conditions:'Maladies chroniques',meds:'Médicaments actuels',doctor:'Médecin traitant',insurance:'Assurance maladie',donor:'Don d’organes',ecName:'Nom du contact',ecPhone:'Tél. d’urgence',notes:'Notes importantes'},yes:'Oui',no:'Non'},
+en:{dir:'ltr',title:'Medical ID Card',ro:'Read-only',nf:'Card not found or invalid link',alert:'Medical alert',ec:'Emergency contact',edit:'Edit',qr:'Create QR code',save:'Save',cancel:'Cancel',close:'Close',photo:'Photo',qrTitle:'Your personal QR',qrHint:'Scanning opens the card directly, no sign-in.',del:'Delete card',sure:'Tap again to confirm',add:'New card',unnamed:'Card',vu:'Viewer page URL (where index.html is hosted)',open:'Open link',big:'Photo removed: data too large for the QR.',
+f:{name:'Full name',dob:'Date of birth',id:'ID number',blood:'Blood type',allergies:'Allergies',conditions:'Chronic conditions',meds:'Current medication',doctor:'Doctor',insurance:'Health insurance',donor:'Organ donor',ecName:'Contact name',ecPhone:'Emergency phone',notes:'Important notes'},yes:'Yes',no:'No'},
+de:{dir:'ltr',title:'Medizinischer Ausweis',ro:'Nur Ansicht',nf:'Karte nicht gefunden oder Link ungültig',alert:'Medizinischer Hinweis',ec:'Notfallkontakt',edit:'Bearbeiten',qr:'QR-Code erstellen',save:'Speichern',cancel:'Abbrechen',close:'Schließen',photo:'Foto',qrTitle:'Ihr persönlicher QR',qrHint:'Beim Scannen öffnet sich die Karte direkt, ohne Anmeldung.',del:'Karte löschen',sure:'Zum Bestätigen erneut tippen',add:'Neue Karte',unnamed:'Karte',vu:'URL der Anzeigeseite (wo index.html liegt)',open:'Link öffnen',big:'Foto entfernt: Daten zu groß für den QR.',
+f:{name:'Vollständiger Name',dob:'Geburtsdatum',id:'Ausweisnummer',blood:'Blutgruppe',allergies:'Allergien',conditions:'Chronische Krankheiten',meds:'Aktuelle Medikamente',doctor:'Hausarzt',insurance:'Krankenversicherung',donor:'Organspender',ecName:'Kontaktname',ecPhone:'Notfalltelefon',notes:'Wichtige Hinweise'},yes:'Ja',no:'Nein'}};
+const $=s=>document.querySelector(s);
+const K=['name','dob','id','blood','allergies','conditions','meds','doctor','insurance','donor','ecName','ecPhone','notes'];
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const b64u=s=>s.replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,'');
+const unb=s=>s.replace(/-/g,'+').replace(/_/g,'/');
+const JP='data:image/jpeg;base64,';
+function enc(d,p){return 'v1.'+b64u(btoa(unescape(encodeURIComponent(JSON.stringify(K.map(k=>d[k]||''))))))+(p?'.'+b64u(p.slice(JP.length)):'')}
+function dec(h){try{const[v,a,b]=h.split('.');if(v!=='v1')return null;const r=JSON.parse(decodeURIComponent(escape(atob(unb(a))))),d={};K.forEach((k,i)=>d[k]=String(r[i]||''));return{d,p:b&&/^[\w-]+$/.test(b)?JP+unb(b):''}}catch(e){return null}}
+function cardHTML(d,p,L){
+ const f=L.f,dn=d.donor==='1'?L.yes:d.donor==='0'?L.no:'';
+ const cell=(k,v,w)=>v?`<div class="cell${w?' w':''}"><small>${f[k]}</small><div>${esc(v)}</div></div>`:'';
+ const al=[['allergies',d.allergies],['conditions',d.conditions]].filter(x=>x[1]).map(x=>`<div><b>${f[x[0]]}:</b> ${esc(x[1])}</div>`).join('');
+ return `<div class="idc"><div class="top"><b>HATEM<i>.ID</i></b><span>${L.title}</span></div>
+ <div class="hero"><div class="ph" style="${p?`background-image:url(${p})`:''}">${p?'':'👤'}</div>
+ <div class="who"><h2>${esc(d.name)||'—'}</h2>${d.dob?`<p>${esc(d.dob)}</p>`:''}${d.id?`<p dir="ltr">ID ${esc(d.id)}</p>`:''}
+ ${d.blood?`<div class="bt"><small>${f.blood}</small><b>${esc(d.blood)}</b></div>`:''}</div></div>
+ ${al?`<div class="al"><h4>⚠ ${L.alert}</h4>${al}</div>`:''}
+ <div class="gr2">${cell('meds',d.meds,1)}${cell('doctor',d.doctor)}${cell('insurance',d.insurance)}${cell('donor',dn)}${cell('notes',d.notes,1)}</div>
+ ${d.ecPhone?`<a class="sos" href="tel:${esc(d.ecPhone.replace(/[^\d+]/g,''))}"><span><small>${L.ec}</small>${esc(d.ecName)}</span><b>📞 ${esc(d.ecPhone)}</b></a>`:''}
+ <div class="ft"><span>${L.ro}</span><span>Hatem.ID</span></div></div>`}
+
+let lang=(navigator.language||'ar').slice(0,2);if(!I[lang])lang='ar';
+function render(){const L=I[lang];document.documentElement.lang=lang;document.documentElement.dir=L.dir;
+ document.querySelectorAll('#langs button').forEach(b=>b.classList.toggle('on',b.dataset.l===lang));
+ const r=dec(location.hash.slice(1));$('#app').innerHTML=r?cardHTML(r.d,r.p,L):`<div class="nf">${esc(L.nf)}</div>`}
+document.querySelectorAll('#langs button').forEach(b=>b.onclick=()=>{lang=b.dataset.l;render()});
+addEventListener('hashchange',render);render();
+</script>
+</body>
+</html>
